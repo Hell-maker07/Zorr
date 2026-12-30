@@ -3,3 +3,10 @@ __pycache__/
 *.pyc
 .venv/
 *.db
+contacts.json
+
+.env
+.venv/
+__pycache__/
+contacts.json
+*.db
